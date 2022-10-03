@@ -2,22 +2,30 @@
 
 ***
 
-* ### `/`
+* #### `/`
     * Splash Page
 
-* ### `/login`
+* #### `/login`
     * SessionForm
 
-* ### `/signup`
+* #### `/signup`
     * SessionForm
 
-* ### `/discover`
+* #### `/discover`
     * FollowRec
     * TrackRec
     * ListenHistory
     * LikesList
+    * Header
+    * AudioPlayer
 
-* ### `/users/:id`
+* #### `/tracks/:id`
+    * TrackDetails
+    * CommentsIndex
+        *CommentItem
+    * TrackRec
+
+* #### `/users/:id`
     * UserProfile
     * Playlist
 
