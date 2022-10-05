@@ -3,7 +3,7 @@
 
 Cloud Tunes is a SoundCloud clone utilizing React Redux front-end, Ruby on Rails back-end, and postgreSQL database. 
 
-[Placeholder Link](soundcloud.com/discover)
+[Placeholder Link](https://soundcloud.com/discover)
 
 ***
 
