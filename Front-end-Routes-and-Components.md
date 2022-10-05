@@ -22,7 +22,7 @@
 * #### `/tracks/:id`
     * TrackDetails
     * CommentsIndex
-        *CommentItem
+        * CommentItem
     * TrackRec
 
 * #### `/users/:id`
