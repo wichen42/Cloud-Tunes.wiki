@@ -3,37 +3,37 @@
 ***
 
 * #### `/`
-    * Splash Page
+    * `Splash Page`
 
 * #### `/login`
-    * SessionForm
+    * `SessionForm`
 
 * #### `/signup`
-    * SessionForm
+    * `SessionForm`
 
 * #### `/discover`
-    * FollowRec
-    * TrackRec
-    * ListenHistory
-    * LikesList
-    * Header
-    * AudioPlayer
+    * `FollowRec`
+    * `TrackRec`
+    * `ListenHistory`
+    * `LikesList`
+    * `Header`
+    * `AudioPlayer`
 
 * #### `/tracks/:id`
-    * TrackDetails
-    * CommentsIndex
-        * CommentItem
-    * TrackRec
+    * `TrackDetails`
+    * `CommentsIndex`
+        * `CommentItem`
+    * `TrackRec`
 
 * #### `/users/:id`
-    * UserProfile
-    * Playlist
+    * `UserProfile`
+    * `Playlist`
 
 * #### `/comments/new`
-    * ChirpForm
+    * `ChirpForm`
 
 * #### `/comments/edit`
-    * ChirpForm
+    * `ChirpForm`
 
 
 
